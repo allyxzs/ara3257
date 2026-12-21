@@ -1,0 +1,10 @@
+name: ara3257
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Tailoring Stock Keeper — tracks wool fabric stock cover, reorder point and order size for a tailoring workshop (ARA 3257, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3257:
+    main: src/main.cr
